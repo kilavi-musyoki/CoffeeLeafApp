@@ -1,0 +1,19 @@
+{
+    "classes": [
+        "healthy",
+        "unhealthy"
+    ],
+    "class_to_idx": {
+        "healthy": 0,
+        "unhealthy": 1
+    },
+    "idx_to_class": {
+        "0": "healthy",
+        "1": "unhealthy"
+    },
+    "img_size": [
+        224,
+        224
+    ],
+    "decision_threshold": 0.07
+}
